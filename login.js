@@ -21,10 +21,10 @@ formularioLogin.addEventListener("submit", function(event) {
     );
 
     if (usuarioEncontrado) {
-        alert("¡Bienvenido," + usuarioEncontrado.nombre + "!");
+        alert("¡Welcome," + usuarioEncontrado.nombre + "!");
 
         window.location.href = "inicio.html";
     } else {
-        alert("Número de control o contraseña incorrectos.");
+        alert("incorrect student ID or password.");
     }
 });
