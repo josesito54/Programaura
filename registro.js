@@ -1,5 +1,6 @@
 //Este archivo valida los datos ingresados y verifica que las contrasenas coincidan y que el numero de control no este registrado
 
+//Guarda los datos del usuario en localStorage y, al terminar, lo dirige a login.html.
 
 const formularioRegistro = document.getElementById("registroForm");
 
