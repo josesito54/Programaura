@@ -1,3 +1,6 @@
+//Este archivo valida los datos ingresados y verifica que las contrasenas coincidan y que el numero de control no este registrado
+
+
 const formularioRegistro = document.getElementById("registroForm");
 
 formularioRegistro.addEventListener("submit", function(event) {
