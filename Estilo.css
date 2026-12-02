@@ -1,3 +1,7 @@
+/*Este codigo sirve para personalizar el diseno de la pagina web , modficando tamanos , espacios y bordes para una mejor presentacion*/
+
+
+
 body {
     background: linear-gradient(135deg, #8bd9e7, #5288ce);
     min-height: 100vh;
