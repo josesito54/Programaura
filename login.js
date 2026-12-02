@@ -1,3 +1,6 @@
+// Este codigo sirve para validar el inicio de seccion,verificando que el numero de control y la contrasena ingresados coincidan con los datos de un usuariop registrado
+
+
 const formularioLogin = document.getElementById("loginForm");
 //tres tristes tigres trgaban trigo en un trigal
 formularioLogin.addEventListener("submit", function(event) {
