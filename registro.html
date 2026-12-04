@@ -1,13 +1,12 @@
-//Este archivo sirve para crear una cuenta ingresando datos personales y escolares del usuario 
+//This file is used to create an account by entering the user's personal and academic information.
 
-//Permite establecer y confirmar una contraseña para completar el registro
-
+//Allows users to set and confirm a password to complete the registration.
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registro de usuarios</title>
+    <title>User Registration</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
         rel="stylesheet">
@@ -16,14 +15,14 @@
 
 <body>
     <div class="login-card">
-        <h2>Crear cuenta</h2>
+        <h2>Create Account</h2>
 
         <form id="registroForm">
 
           
             <div class="mb-3">
                 <label for="nombre" class="form-label">
-                    Nombre 
+                    First Name 
                 </label>
                 <input type="text"
                     class="form-control"
@@ -33,7 +32,7 @@
             
               <div class="mb-3">
                 <label for="nombre" class="form-label">
-                    ApellidoP
+                    Last Name (Paternal)
                 </label>
                 <input type="text"
                     class="form-control"
@@ -43,7 +42,7 @@
 
               <div class="mb-3">
                 <label for="nombre" class="form-label">
-                    ApellidoM
+                    Last Name (Maternal)
                 </label>
                 <input type="text"
                     class="form-control"
@@ -53,7 +52,7 @@
 
             <div class="mb-3">
                 <label for="control" class="form-label">
-                    Número de control
+                    Student ID Number
                 </label>
                 <input type="text"
                     class="form-control"
@@ -63,25 +62,25 @@
 
             <div class="mb-3">
                 <label for="semestre" class="form-label">
-                    Semestre
+                    Semester
                 </label>
                 <select class="form-control"
                     id="semestre"
                     required>
-                    <option value="">Selecciona tu semestre</option>
-                    <option value="1">1°</option>
-                    <option value="2">2°</option>
-                    <option value="3">3°</option>
-                    <option value="4">4°</option>
-                    <option value="5">5°</option>
-                    <option value="6">6°</option>
+                    <option value="">Select your semester</option>
+                    <option value="1">1st</option>
+                    <option value="2">2nd</option>
+                    <option value="3">3th</option>
+                    <option value="4">4th</option>
+                    <option value="5">5th</option>
+                    <option value="6">6th</option>
                 </select>
             </div>
 
            
             <div class="mb-3">
                 <label for="especialidad" class="form-label">
-                    Especialidad
+                    Specialization
                 </label>
                 <input type="text"
                     class="form-control"
@@ -92,21 +91,21 @@
            
             <div class="mb-3">
                 <label for="turno" class="form-label">
-                    Turno
+                    Shift
                 </label>
                 <select class="form-control"
                     id="turno"
                     required>
-                    <option value="">Selecciona tu turno</option>
-                    <option value="Matutino">Matutino</option>
-                    <option value="Vespertino">Vespertino</option>
+                    <option value="">Select your shift</option>
+                    <option value="Matutino">Morning</option>
+                    <option value="Vespertino">Afternoon</option>
                 </select>
             </div>
 
            
             <div class="mb-3">
                 <label for="password" class="form-label">
-                    Contraseña
+                    Password
                 </label>
 
                 <input type="password"
@@ -119,7 +118,7 @@
             
             <div class="mb-3">
                 <label for="confirmar" class="form-label">
-                    Confirmar contraseña
+                    Confirm Password
                 </label>
 
                 <input type="password"
@@ -131,12 +130,12 @@
 
             <button type="submit"
                 class="btn btn-success btn-login">
-                Registrarme
+                Register
             </button>
 
             <div class="text-center mt-3">
                 <a href="login.html">
-                    ¿Ya tienes cuenta? Inicia sesión
+                    Already have an account? Log in
                 </a>
             </div>
 
