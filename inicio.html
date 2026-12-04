@@ -1,14 +1,14 @@
-//Este archivo sirve para crear la pagina principal de la tienda,mostrando los libros,sus imagenes,nombres,precios, ademas de permitir buscar materias 
+<!-- This file is used to create the store's homepage, displaying books, their images, names, and prices, as well as allowing users to search for subjects. -->
 
-//Permite buscar productos y agregarlos al carrito de compras, además de consultar el total y quitar o eliminar productos.
+<!-- Allows users to search for products and add them to the shopping cart, check the total, and remove or delete products. -->
 
 <!DOCTYPE html>
-<html lang="es">
-    //la poderosisima maquina celeste del cruz azul
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tienda de materias</title>
+    <title>Subject Store</title>
 
     <style>
         body {
@@ -89,7 +89,7 @@
 
 <body>
 
-    <h1>T ienda de materias </h1>
+    <h1>Subject Store </h1>
 
     <input
         type="text"
@@ -102,30 +102,30 @@
    
     <div class="contenedor">
 
-        <div class="producto" data-nombre="ingles">
+        <div class="producto" data-nombre="english">
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL9exyAQ8OVkPN8GcKK-zLoUeoceq17Wjhoh_WFPbOWw&s=10" alt="Inglés">
-            <h2>Inglés</h2>
+            <h2>English</h2>
             <p class="precio">$250.00</p>
             <button onclick="agregarCarrito('Inglés', 100)">
-                Agregar al carrito
+                Add to Cart
             </button>
         </div>
 
-        <div class="producto" data-nombre="matematicas">
+        <div class="producto" data-nombre="mathematics">
             <img src="https://www.libcientifica.com/imagenes/9789709/978970966310.GIF" alt="Matemáticas">
-            <h2>Matemáticas</h2>
+            <h2>Mathematics</h2>
             <p class="precio">$250.00</p>
             <button onclick="agregarCarrito('Matemáticas', 120)">
                 Agregar al carrito
             </button>
         </div>
 
-        <div class="producto" data-nombre="la energia">
+        <div class="producto" data-nombre="energy">
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe6-Lf7KGU8WPeAqQ8fZ9CLPN7hRQi5EviuDGBMUj_OKmvsU2haBzZHcY&s=10" alt="La energía">
-            <h2>La energía</h2>
+            <h2>Energy</h2>
             <p class="precio">$250.00</p>
             <button onclick="agregarCarrito('La energía', 80)">
-                Agregar al carrito
+                                Add to Cart
             </button>
         </div>
 
@@ -134,16 +134,16 @@
   
     <div id="carrito">
 
-        <h2>🛒 MI CARRITO</h2>
+        <h2>🛒 MY SHOPPING CART</h2>
 
         <div id="listaCarrito">
-            <p>Tu carrito está vacío.</p>
+            <p>Your shopping cart is empty.</p>
         </div>
 
         <h3 id="total">Total: $0.00</h3>
 
         <button onclick="vaciarCarrito()">
-            Vaciar carrito
+            Empty Cart
         </button>
 
     </div>
@@ -176,7 +176,7 @@
             lista.innerHTML = "";
 
             if (carrito.length === 0) {
-                lista.innerHTML = "<p>Tu carrito está vacío.</p>";
+                lista.innerHTML = "<p>Your shopping cart is empty</p>";
             }
 
             carrito.forEach((producto, index) => {
@@ -188,7 +188,7 @@
                         x ${producto.cantidad}
 
                         <button onclick="quitarProducto(${index})">
-                            Quitar
+                            Remove
                         </button>
                     </p>
                 `;
