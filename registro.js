@@ -17,12 +17,12 @@ formularioRegistro.addEventListener("submit", function(event) {
 
    
     if (password !== confirmar) {
-        alert("Las contraseñas no coinciden.");
+        alert("The passwords dont match.");
         return;
     }
 
     if (password.length < 8) {
-        alert("La contraseña debe tener al menos 8 caracteres.");
+        alert("The password must have at least 8 characters.");
         return;
     }
 
@@ -37,7 +37,7 @@ formularioRegistro.addEventListener("submit", function(event) {
     );
 
     if (existe) {
-        alert("Este número de control ya está registrado.");
+        alert("This ID is already registred.");
         return;
     }
 
@@ -55,7 +55,7 @@ formularioRegistro.addEventListener("submit", function(event) {
 
     localStorage.setItem("usuarios", JSON.stringify(usuarios));
 
-    alert("¡Registrado con éxito!");
+    alert("¡Registration succesfull!");
 
     window.location.href = "login.html";
 });
